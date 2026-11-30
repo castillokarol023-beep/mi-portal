@@ -12,4 +12,7 @@ if (usuario === "karol" && clave ==="1234"){
 }
 });
 
-app.listen(3000,() => console.log("portal en http://localhost:3000"))
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log("portal en el puerto " + PORT);
+});
